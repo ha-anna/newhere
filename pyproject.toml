@@ -4,7 +4,10 @@ name = "newhere"
 version = "0.1.0"
 description = "Personalized job discovery and career monitoring."
 requires-python = ">=3.12,<3.13"
-dependencies = []
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.28,<0.29",
+]
 
 [dependency-groups]
 dev = [
@@ -12,6 +15,8 @@ dev = [
     "pytest-cov>=6,<8",
     "ruff>=0.14,<1",
     "mypy>=1.15,<2",
+    "pytest-asyncio>=1.5.0",
+    "pytest-httpx>=0.36,<0.37",
 ]
 
 [build-system]
