@@ -33,6 +33,7 @@ class JobPosting:
     employment_type: EmploymentType = EmploymentType.UNKNOWN
     deadline: datetime | None = None
     first_seen_at: datetime | None = None
+    external_links: tuple[str, ...] = ()
 
     "identity gives one consistent way to identify jobs"
 
